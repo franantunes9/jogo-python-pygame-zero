@@ -12,6 +12,8 @@ O jogo começa numa tela de início (aperte Espaço), dura 30 segundos e guarda 
 
 ## Jogo 2: quiz de Python (`quiz_python.py`)
 
+![Tela do quiz de Python](docs/quiz-tela.png)
+
 Quiz com 12 perguntas de múltipla escolha, respondidas com o mouse. Os temas são print e input, variáveis e tipos de dados, dicionários, condições (if, elif, else), operadores lógicos, loops for e while, listas, funções e o básico do Pygame Zero. O jogo mostra se você acertou, toca um efeito sonoro e mostra a pontuação no final.
 
 ## Como rodar
